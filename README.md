@@ -6,9 +6,9 @@ A mood journal web app built while completing Scrimba's Learn Firebase course.
 
 ## Screenshots
 <p align="center">
-  <img src="screenshots/login.png" height="320" alt="Login screen" />
-  <img src="screenshots/home.png" height="320" alt="Home screen" />
-  <img src="screenshots/edit.png" height="320" alt="Edit and delete entries" />
+  <img src="docs/screenshots/login.png" height="320" alt="Login screen" />
+  <img src="docs/screenshots/home.png" height="320" alt="Home screen" />
+  <img src="docs/screenshots/edit.png" height="320" alt="Edit and delete entries" />
 </p>
 
 ## Features
@@ -20,3 +20,6 @@ A mood journal web app built while completing Scrimba's Learn Firebase course.
 
 ## Tech Stack
 HTML, CSS, JavaScript, Firebase (Auth, Firestore, Hosting)
+
+## Documentation
+See [project documentation](docs/DOCUMENTATION.md).
