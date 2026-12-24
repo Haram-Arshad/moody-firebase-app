@@ -2,6 +2,16 @@
 
 ## Overview
 Moody is a mood journal web app built with HTML, CSS, JavaScript and Firebase.
+## Architecture
+
+```mermaid
+flowchart LR
+    U[User] --> A[Web App<br/>HTML, CSS, JS]
+    H[Firebase Hosting] -->|serves| A
+    A -->|sign in| Auth[Firebase Authentication]
+    A -->|create, read, update, delete| DB[(Cloud Firestore)]
+    R[Security Rules] -->|protect| DB
+```
 
 ## Features
 - Sign in with Google or email/password
