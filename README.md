@@ -23,3 +23,6 @@ HTML, CSS, JavaScript, Firebase (Auth, Firestore, Hosting)
 
 ## Documentation
 See [project documentation](docs/DOCUMENTATION.md).
+
+## Showcase
+📑 **[View project slides](docs/moody-showcase.pdf)**
